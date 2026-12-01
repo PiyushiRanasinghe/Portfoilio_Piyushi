@@ -18,8 +18,8 @@ export const portfolioData = {
     // Drop a photo in /public/profile.jpg and set avatarUrl: "/profile.jpg"
     avatarUrl: "",
     // Add your exact profile URLs here when ready
-    linkedinUrl: "",
-    githubUrl: "",
+    linkedinUrl: "https://www.linkedin.com/in/piyushi-ranasinghe-07a93828b/",
+    githubUrl: "https://github.com/PiyushiRanasinghe",
     shortSummary:
       "Final-year Software Engineering undergraduate at SLIIT with 1 year of industry experience across C++, Java, and MERN. Driven to build scalable backend systems, microservices, and tested production software.",
     summary:
@@ -164,12 +164,14 @@ export const portfolioData = {
   },
 
   projects: [
+    // Add each project's repository URL in `githubUrl` (e.g. "https://github.com/PiyushiRanasinghe/your-repo")
     {
       id: "food-ordering",
       title: "Food Ordering & Delivery System",
       role: "Team Leader",
       category: "Microservices & Cloud",
       featured: true,
+      githubUrl: "",
       summary:
         "Microservices platform for restaurants, orders & delivery with payments, notifications, live tracking & RBAC.",
       architectureHighlights: [
@@ -185,6 +187,7 @@ export const portfolioData = {
       role: "Microservices Developer",
       category: "Microservices & Cloud",
       featured: true,
+      githubUrl: "https://github.com/SLIIT-CTSE-2026/BookNest-Online-Book-Store",
       summary:
         "Cloud-deployed bookstore split into independent services for orders, purchases, customers, suppliers & feedback.",
       architectureHighlights: [
@@ -200,7 +203,8 @@ export const portfolioData = {
       role: "AI & IoT Researcher",
       category: "AI & Research",
       featured: true,
-      status: "In Progress",
+      status: "Completed",
+      githubUrl: "https://github.com/OrchidCompanion/R26-SE-006",
       summary:
         "AI + IoT orchid care app predicting growth stages from leaf segmentation & NPK sensor telemetry.",
       architectureHighlights: [
@@ -216,7 +220,7 @@ export const portfolioData = {
         "FastAPI",
         "React Native",
         "ESP32",
-        "Supabase",
+        "PostgreSQL",
       ],
     },
     {
@@ -225,6 +229,7 @@ export const portfolioData = {
       role: "ML Developer",
       category: "AI & Research",
       featured: false,
+      githubUrl: "",
       summary:
         "NLP study assistant for syllabus summarization, quiz generation, auto-grading & PDF study exports.",
       architectureHighlights: [
@@ -240,6 +245,7 @@ export const portfolioData = {
       role: "Software Engineering Intern (SLT)",
       category: "Blockchain & Enterprise",
       featured: false,
+      githubUrl: "",
       summary:
         "Blockchain credential & identity verification built on MERN, Solidity smart contracts & MetaMask.",
       architectureHighlights: [
@@ -255,6 +261,7 @@ export const portfolioData = {
       role: "Trainee Web Developer (Phenom)",
       category: "Blockchain & Enterprise",
       featured: false,
+      githubUrl: "",
       summary:
         "Role-based ERP admin, HR/payroll tracker & e-commerce suite built with Redux Toolkit & Material UI.",
       architectureHighlights: [

@@ -968,6 +968,26 @@
     border-block-start: 1px solid var(--border);
   }
 
+  .project-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .project-actions .btn-secondary {
+    flex: 1 1 auto;
+  }
+
+  .dialog-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    justify-content: flex-end;
+    padding-block-start: 0.5rem;
+  }
+
   /* Native Modal Dialog */
   dialog.project-dialog {
     margin: auto;

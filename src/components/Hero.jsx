@@ -1,4 +1,4 @@
-import { ArrowRight, Bot, Layers, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowRight, Bot, Code2, Layers, Mail, MapPin, Phone } from "lucide-react";
 import { portfolioData } from "../data/portfolioData";
 
 export default function Hero({ onOpenChat }) {
@@ -57,6 +57,17 @@ export default function Hero({ onOpenChat }) {
               <MapPin size={15} aria-hidden="true" />
               <span>{profile.location}</span>
             </span>
+            {profile.githubUrl && (
+              <a
+                href={profile.githubUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="quick-meta-item quick-meta-link"
+              >
+                <Code2 size={15} aria-hidden="true" />
+                <span>GitHub</span>
+              </a>
+            )}
           </div>
         </div>
 
